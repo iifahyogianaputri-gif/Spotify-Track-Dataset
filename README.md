@@ -10,7 +10,7 @@
 | `<109092500020>` | `<Pasya Putri Maharani>` |
 | `<109092500027>` | `<Ifah Yogiana Putri>` |
 
-Kelas: `<Kelas>` · Dosen pengampu: `<Nama Dosen>`
+Kelas: `<S1SE 09-01>` · Dosen pengampu: `<Maryona Septiara>`
 
 ---
 
