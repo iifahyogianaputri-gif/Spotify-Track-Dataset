@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urutan Artis: Shell Sort vs Merge Sort</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Urutkan katalog lagu berdasarkan nama artis</h1>
+  <p>Shell Sort (iteratif) dan Merge Sort (rekursif), ditulis sendiri, dijalankan pada Spotify Tracks Dataset. Keduanya dipanggil lewat satu antarmuka yang sama (Strategy Pattern).</p>
+</header>
+
+<main>
+  <section class="panel" aria-labelledby="h-data">
+    <h2 id="h-data">1. Data</h2>
+    <div class="row">
+      <label class="file">
+        <span>Muat <code>dataset.csv</code> dari Kaggle</span>
+        <input type="file" id="file" accept=".csv,text/csv">
+      </label>
+      <p id="dataStatus" class="status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-sort">
+    <h2 id="h-sort">2. Urutkan</h2>
+    <div class="controls">
+      <fieldset class="seg">
+        <legend>Algoritma</legend>
+        <label><input type="radio" name="algo" value="shell" checked><span>Shell Sort <small>iteratif</small></span></label>
+        <label><input type="radio" name="algo" value="merge"><span>Merge Sort <small>rekursif</small></span></label>
+      </fieldset>
+      <label class="field">Jumlah lagu (n)
+        <input type="number" id="size" min="2" max="200000" value="1000" list="sizes">
+        <datalist id="sizes"><option value="100"><option value="1000"><option value="5000"><option value="10000"><option value="50000"><option value="100000"></datalist>
+      </label>
+      <label class="field">Kondisi data awal
+        <select id="scenario">
+          <option value="average">Acak (average case)</option>
+          <option value="best">Sudah terurut A–Z (best case)</option>
+          <option value="worst">Terbalik Z–A (worst case)</option>
+        </select>
+      </label>
+      <label class="field">Ulangan ukur
+        <input type="number" id="reps" min="1" max="20" value="5">
+      </label>
+    </div>
+    <div class="actions">
+      <button id="btnSort" class="primary">Urutkan</button>
+      <button id="btnCompare">Bandingkan keduanya</button>
+    </div>
+
+    <div id="cards" class="cards" aria-live="polite"></div>
+    <div class="tablewrap">
+      <table id="preview" hidden>
+        <caption id="previewCap"></caption>
+        <thead><tr><th>#</th><th>Artis</th><th>Album</th><th>Lagu</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-bench">
+    <h2 id="h-bench">3. Uji running time</h2>
+    <p class="hint">Menjalankan kedua algoritma pada tiga kondisi data dan beberapa ukuran input. Data uji diambil dari dataset yang sedang dimuat (sampling; bootstrap bila n lebih besar dari jumlah baris). Waktu diukur dengan <code>performance.now()</code> hanya di sekitar pemanggilan fungsi sort.</p>
+    <div class="controls">
+      <fieldset class="sizes">
+        <legend>Ukuran input</legend>
+        <label><input type="checkbox" value="100" checked>100</label>
+        <label><input type="checkbox" value="1000" checked>1.000</label>
+        <label><input type="checkbox" value="5000" checked>5.000</label>
+        <label><input type="checkbox" value="10000" checked>10.000</label>
+        <label><input type="checkbox" value="50000" checked>50.000</label>
+        <label><input type="checkbox" value="100000" checked>100.000</label>
+      </fieldset>
+      <label class="field">Ulangan per titik
+        <input type="number" id="benchReps" min="1" max="20" value="5">
+      </label>
+    </div>
+    <div class="actions">
+      <button id="btnBench" class="primary">Jalankan benchmark</button>
+      <progress id="progress" value="0" max="1" hidden></progress>
+      <span id="progressText" class="status"></span>
+    </div>
+
+    <div id="benchOut" hidden>
+      <div class="tabs" role="tablist">
+        <button role="tab" data-sc="best">Best case</button>
+        <button role="tab" data-sc="average" aria-selected="true">Average case</button>
+        <button role="tab" data-sc="worst">Worst case</button>
+        <label class="logtoggle"><input type="checkbox" id="logScale"> Skala log–log</label>
+      </div>
+      <div id="chart" class="chart"></div>
+      <div class="actions">
+        <button id="dlSvg">Unduh grafik (SVG)</button>
+        <button id="dlPng">Unduh grafik (PNG)</button>
+        <button id="dlJson">Unduh data (JSON)</button>
+      </div>
+      <div class="tablewrap"><table id="benchTable"></table></div>
+      <div class="tablewrap"><table id="expTable"></table></div>
+    </div>
+  </section>
+</main>
+
+<footer>Tugas Besar Analisis Kompleksitas Algoritma — Shell Sort vs Merge Sort</footer>
+
+<script src="data/sample-data.js"></script>
+<script src="lab.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

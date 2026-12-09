@@ -1,0 +1,41 @@
+,track_id,artists,album_name,track_name,popularity,track_genre
+0,s001,Gen Hoshino,Comedy,Comedy,73,acoustic
+1,s002,Ben Woodward,Ghost (Acoustic),Ghost - Acoustic,55,acoustic
+2,s003,Ingrid Michaelson;ZAYN,To Begin Again,To Begin Again,57,acoustic
+3,s004,Kina Grannis,Crazy Rich Asians (Original Motion Picture Soundtrack),Can't Help Falling In Love,71,acoustic
+4,s005,Chord Overstreet,Hold On,Hold On,82,acoustic
+5,s006,Tyrone Wells,Days I Will Remember,Days I Will Remember,58,acoustic
+6,s007,A Great Big World;Christina Aguilera,Is There Anybody Out There?,Say Something,74,acoustic
+7,s008,Jason Mraz;Colbie Caillat,We Sing. We Dance. We Steal Things.,Lucky,70,acoustic
+8,s009,Passenger,All The Little Lights,Let Her Go,80,acoustic
+9,s010,Ed Sheeran,+,The A Team,75,acoustic
+10,s011,Coldplay,Parachutes,Yellow,87,alt-rock
+11,s012,Radiohead,OK Computer,Karma Police,79,alt-rock
+12,s013,The Killers,Hot Fuss,Mr. Brightside,86,alt-rock
+13,s014,Arctic Monkeys,AM,Do I Wanna Know?,88,alt-rock
+14,s015,Foo Fighters,The Colour and the Shape,Everlong,77,alt-rock
+15,s016,Green Day,American Idiot,Boulevard of Broken Dreams,82,punk
+16,s017,Dewa 19,Bintang Lima,Kangen,66,pop
+17,s018,Raisa,Heart to Heart,Terjebak Nostalgia,61,pop
+18,s019,Tulus,Monokrom,Monokrom,68,pop
+19,s020,NOAH,Seperti Seharusnya,Tak Lagi Sama,59,pop
+20,s021,Sheila On 7,Kisah Klasik Untuk Masa Depan,Dan,64,pop
+21,s022,Hindia,Menari dengan Bayangan,Secukupnya,72,indie
+22,s023,Pamungkas,Solipsism,To The Bone,70,indie
+23,s024,Taylor Swift,1989,Blank Space,89,pop
+24,s025,Adele,21,Rolling in the Deep,85,pop
+25,s026,Bruno Mars,Doo-Wops & Hooligans,Just the Way You Are,81,pop
+26,s027,Billie Eilish,WHEN WE ALL FALL ASLEEP WHERE DO WE GO?,bad guy,92,pop
+27,s028,The Weeknd,After Hours,Blinding Lights,95,r-n-b
+28,s029,Daft Punk,Random Access Memories,Get Lucky,83,electronic
+29,s030,Queen,A Night At The Opera,Bohemian Rhapsody,90,rock
+30,s031,Nirvana,Nevermind,Smells Like Teen Spirit,84,grunge
+31,s032,Eminem,The Marshall Mathers LP,The Real Slim Shady,80,hip-hop
+32,s033,Kendrick Lamar,DAMN.,HUMBLE.,86,hip-hop
+33,s034,"Earth, Wind & Fire",That's the Way of the World,September,83,funk
+34,s035,ABBA,Arrival,Dancing Queen,82,pop
+35,s036,Ariana Grande,Sweetener,no tears left to cry,78,pop
+36,s037,BTS,Map of the Soul: 7,ON,79,k-pop
+37,s038,BLACKPINK,THE ALBUM,How You Like That,80,k-pop
+38,s039,Yoasobi,THE BOOK,Yoru ni Kakeru,76,j-pop
+39,s040,Åsa Ek,Test Album,Lagu Uji,10,test
