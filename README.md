@@ -7,10 +7,11 @@
 
 | NIM | Nama Lengkap |
 |---|---|
-| `<NIM 1>` | `<Nama Lengkap 1>` |
-| `<NIM 2>` | `<Nama Lengkap 2>` |
+| `<109092500019>` | `<Apriani Putri>` |
+| `<109092500020>` | `<Pasya Putri Maharani>` |
+| `<109092500027>` | `<Ifah Yogiana Putri>` |
 
-Kelas: `<Kelas>` · Dosen pengampu: `<Nama Dosen>`
+Kelas: `<S1SE-09-01>` · Dosen pengampu: `<Maryona Septiara, S.Pd., M.Kom.>`
 
 ---
 
